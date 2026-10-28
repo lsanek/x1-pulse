@@ -1,0 +1,536 @@
+{
+ "generated_at": 1797102060,
+ "network": {
+  "slot": 99880546,
+  "slots_per_sec": 2.74
+ },
+ "sample": {
+  "runs": 94,
+  "blocks_sampled": 1880,
+  "blocks_produced": 237717,
+  "hours_covered": 24.2,
+  "tx_in_sample": 3221,
+  "per_run": 20
+ },
+ "activity": {
+  "tx_24h": 404745,
+  "tx_prev_24h": 403856,
+  "tx_per_block": 1.71,
+  "wallets_24h": 43,
+  "wallets_prev_24h": 33,
+  "blocks_per_day": 236237,
+  "hourly": [
+   {
+    "t": 1797019260,
+    "tx": 16375,
+    "wallets": 16
+   },
+   {
+    "t": 1797022860,
+    "tx": 16111,
+    "wallets": 14
+   },
+   {
+    "t": 1797026460,
+    "tx": 16914,
+    "wallets": 13
+   },
+   {
+    "t": 1797030060,
+    "tx": 15862,
+    "wallets": 14
+   },
+   {
+    "t": 1797033660,
+    "tx": 15643,
+    "wallets": 14
+   },
+   {
+    "t": 1797037260,
+    "tx": 19506,
+    "wallets": 15
+   },
+   {
+    "t": 1797040860,
+    "tx": 17628,
+    "wallets": 15
+   },
+   {
+    "t": 1797044460,
+    "tx": 18360,
+    "wallets": 15
+   },
+   {
+    "t": 1797048060,
+    "tx": 16023,
+    "wallets": 13
+   },
+   {
+    "t": 1797051660,
+    "tx": 14292,
+    "wallets": 13
+   },
+   {
+    "t": 1797055260,
+    "tx": 16010,
+    "wallets": 15
+   },
+   {
+    "t": 1797058860,
+    "tx": 19448,
+    "wallets": 16
+   },
+   {
+    "t": 1797062460,
+    "tx": 14528,
+    "wallets": 13
+   },
+   {
+    "t": 1797066060,
+    "tx": 17239,
+    "wallets": 14
+   },
+   {
+    "t": 1797069660,
+    "tx": 17242,
+    "wallets": 15
+   },
+   {
+    "t": 1797073260,
+    "tx": 16004,
+    "wallets": 14
+   },
+   {
+    "t": 1797076860,
+    "tx": 14419,
+    "wallets": 15
+   },
+   {
+    "t": 1797080460,
+    "tx": 16438,
+    "wallets": 13
+   },
+   {
+    "t": 1797084060,
+    "tx": 16991,
+    "wallets": 16
+   },
+   {
+    "t": 1797087660,
+    "tx": 17000,
+    "wallets": 17
+   },
+   {
+    "t": 1797091260,
+    "tx": 17091,
+    "wallets": 16
+   },
+   {
+    "t": 1797094860,
+    "tx": 22245,
+    "wallets": 23
+   },
+   {
+    "t": 1797098460,
+    "tx": 15835,
+    "wallets": 16
+   },
+   {
+    "t": 1797102060,
+    "tx": 16854,
+    "wallets": 13
+   }
+  ],
+  "daily": [
+   {
+    "t": 1796583660,
+    "tx": null,
+    "wallets": null
+   },
+   {
+    "t": 1796670060,
+    "tx": null,
+    "wallets": null
+   },
+   {
+    "t": 1796756460,
+    "tx": null,
+    "wallets": null
+   },
+   {
+    "t": 1796842860,
+    "tx": 389542,
+    "wallets": 29
+   },
+   {
+    "t": 1796929260,
+    "tx": 401113,
+    "wallets": 46
+   },
+   {
+    "t": 1797015660,
+    "tx": 403856,
+    "wallets": 33
+   },
+   {
+    "t": 1797102060,
+    "tx": 404745,
+    "wallets": 43
+   }
+  ]
+ },
+ "programs": [
+  {
+   "id": "11111111111111111111111111111111",
+   "name": "System (XNT transfers)",
+   "tx": 2404,
+   "share": 74.63520645762186
+  },
+  {
+   "id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+   "name": "Token-2022 (X1)",
+   "tx": 505,
+   "share": 15.678360757528717
+  },
+  {
+   "id": "8iq6zqaEVcfaym2u8t939PAN5jmfPVc6Z333RuxKTTZX",
+   "name": "MEMO minting (memo.rip)",
+   "tx": 440,
+   "share": 13.660353927351753
+  },
+  {
+   "id": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+   "name": "Memo",
+   "tx": 440,
+   "share": 13.660353927351753
+  },
+  {
+   "id": "BxUNg2yo5371BQMZPkfcxdCptFRDHkhvEXNM1QNPBRYU",
+   "name": "Randomness oracle (commit/reveal bot)",
+   "tx": 288,
+   "share": 8.94132257063024
+  },
+  {
+   "id": "sEsYH97wqmfnkzHedjNcw3zyJdPvUmsa9AixhS4b4fN",
+   "name": "Unknown program",
+   "tx": 73,
+   "share": 2.2663769015833592
+  },
+  {
+   "id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "name": "SPL Token",
+   "tx": 54,
+   "share": 1.6764979819931698
+  },
+  {
+   "id": "Edy8h6pknTP2hmtNZNLpWxqsZK7gFgC2QCZwhfgtUekX",
+   "name": "Unknown program",
+   "tx": 20,
+   "share": 0.6209251785159888
+  },
+  {
+   "id": "834Z1EJhbQuhUJBD7apc3GKTHGYKN6Ya7Q9hghM7BgKU",
+   "name": "Unknown program",
+   "tx": 8,
+   "share": 0.24837007140639553
+  },
+  {
+   "id": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+   "name": "Associated Token Account",
+   "tx": 5,
+   "share": 0.1552312946289972
+  }
+ ],
+ "memo": {
+  "mint": "memoX1sJsBY6od7CfQ58XooRALwnocAZen4L7mW1ick",
+  "program": "8iq6zqaEVcfaym2u8t939PAN5jmfPVc6Z333RuxKTTZX",
+  "site": "https://memo.rip",
+  "supply": "16,080,527",
+  "minters": [
+   {
+    "wallet": "7VkcYL1TYh5JhEA1pYsoM9c57QaQ1qjvNcwnaNmaXukc",
+    "tx": 440,
+    "amount": 396.0
+   }
+  ],
+  "holders": [
+   {
+    "owner": "9Dpjw2pB5kXJr6ZTHiqzEMfJPic3om9jgNacnwpLCoaU",
+    "amount": 3564768.055591,
+    "pct": 22.168229036218776
+   },
+   {
+    "owner": "9Dpjw2pB5kXJr6ZTHiqzEMfJPic3om9jgNacnwpLCoaU",
+    "amount": 2750703.978379,
+    "pct": 17.105807405310784
+   },
+   {
+    "owner": "EkD5XJrfgbZbBZ6zYx9Rdaqw4z2t4TCe6gh5BE4KJc76",
+    "amount": 1128093.542862,
+    "pct": 7.01527719123882
+   },
+   {
+    "owner": "46Hc9dU2cJQGSEYRJ8YjCyPYtWv4Bbs86pWoqirufFtW",
+    "amount": 1033650.813033,
+    "pct": 6.427966030174259
+   },
+   {
+    "owner": "38EMLARfmikZDwLgcHim6kGdVFhbccunJqKnXT1rre51",
+    "amount": 1010546.2,
+    "pct": 6.284285334678397
+   },
+   {
+    "owner": "4baBK2uFD1cAZnbgNgBj8RWJjvpf5JECjBJjYkq7kRmv",
+    "amount": 1001337.0,
+    "pct": 6.227016067321674
+   },
+   {
+    "owner": "9CRGtzTrbAp3QWLmPm7Ve4WEm4UuhgndN9njeEqj8RYY",
+    "amount": 932819.9,
+    "pct": 5.800928663594172
+   },
+   {
+    "owner": "6DdYnjtjUkDavFcSuHnvFAPMqeoNZS9gkgw1pfQ5MQyx",
+    "amount": 376883.850735,
+    "pct": 2.343728229398203
+   },
+   {
+    "owner": "F5wL2Ufe1egk2n9PPLRZfL2SCpgWrK8zUsiqVYDq55AK",
+    "amount": 328736.0,
+    "pct": 2.0443111099530507
+   },
+   {
+    "owner": "9Dpjw2pB5kXJr6ZTHiqzEMfJPic3om9jgNacnwpLCoaU",
+    "amount": 250563.82168,
+    "pct": 1.5581816546186578
+   }
+  ],
+  "mint_tx_24h": 440
+ },
+ "tokens": {
+  "active": [
+   {
+    "mint": "memoX1sJsBY6od7CfQ58XooRALwnocAZen4L7mW1ick",
+    "name": "MEMO Engraves Memories Onchain",
+    "symbol": "MEMO",
+    "score": 55,
+    "risk": "medium",
+    "flags": [
+     "Mint authority is ACTIVE – the creator can print unlimited new tokens.",
+     "Largest holder owns 22.4% of supply.",
+     "Top 10 holders own 76.9% of supply."
+    ],
+    "program": "spl-token-2022",
+    "supply": "16,069,404.8",
+    "mint_authority": true,
+    "freeze_authority": false,
+    "tx": 443
+   },
+   {
+    "mint": "B69chRzqzDCmdB5WYB8NRu5Yv5ZA95ABiZcdzCgGm9Tq",
+    "name": "USDC.X",
+    "symbol": "USDC.X",
+    "score": 65,
+    "risk": "medium",
+    "flags": [
+     "Mint authority is ACTIVE – the creator can print unlimited new tokens.",
+     "Top 10 holders own 61.8% of supply."
+    ],
+    "program": "spl-token-2022",
+    "supply": "62,446.5370",
+    "mint_authority": true,
+    "freeze_authority": false,
+    "tx": 62
+   },
+   {
+    "mint": "EFPkbXTdr3c7aRbCEKoJDYdbbzgzVDBShYGybP3gQwmy",
+    "name": "ANL Protocol",
+    "symbol": "ANL",
+    "score": 85,
+    "risk": "low",
+    "flags": [
+     "Largest holder owns 20.1% of supply.",
+     "Top 10 holders own 62.6% of supply."
+    ],
+    "program": "spl-token-2022",
+    "supply": "995,021,943.5738",
+    "mint_authority": false,
+    "freeze_authority": false,
+    "tx": 17
+   },
+   {
+    "mint": "D1WKzPhAVeKejYej4uA1V54MAiYkyTx8w3ZWVzVmukFf",
+    "name": "MR. EGGPLANT",
+    "symbol": "MR. EGGPLANT",
+    "score": 75,
+    "risk": "low",
+    "flags": [
+     "Largest holder owns 27.3% of supply.",
+     "Top 10 holders own 82.9% of supply."
+    ],
+    "program": "spl-token-2022",
+    "supply": "906,485,721.9999",
+    "mint_authority": false,
+    "freeze_authority": false,
+    "tx": 14
+   },
+   {
+    "mint": "9B5wngHiCprCAPARSrdYbLaD9iwwpCzgJf4s3KYkPDiz",
+    "name": "Degen",
+    "symbol": "DGN",
+    "score": 30,
+    "risk": "high",
+    "flags": [
+     "Mint authority is ACTIVE – the creator can print unlimited new tokens.",
+     "Largest holder owns 80.7% of supply.",
+     "Top 10 holders own 94.8% of supply."
+    ],
+    "program": "spl-token-2022",
+    "supply": "523,828,390.2349",
+    "mint_authority": true,
+    "freeze_authority": false,
+    "tx": 11
+   },
+   {
+    "mint": "54uAdhRHZmbGnD1tATH7F7Qp5us7xsXJQTf6MpMEdFbg",
+    "name": "JACK",
+    "symbol": "JACK",
+    "score": 95,
+    "risk": "low",
+    "flags": [
+     "Top 10 holders own 51.8% of supply."
+    ],
+    "program": "spl-token-2022",
+    "supply": "20.9998",
+    "mint_authority": false,
+    "freeze_authority": false,
+    "tx": 8
+   },
+   {
+    "mint": "C9P839X3i1ijPyCvHEg3HpbEVjBLHJdxGXjez3yVn3Rz",
+    "name": "Test",
+    "symbol": "Test",
+    "score": 80,
+    "risk": "low",
+    "flags": [
+     "Transfer fee: 5.00% on every transfer.",
+     "Top 10 holders own 83.3% of supply."
+    ],
+    "program": "spl-token-2022",
+    "supply": "887,610,979.1712",
+    "mint_authority": false,
+    "freeze_authority": false,
+    "tx": 8
+   },
+   {
+    "mint": "ACor5a1JMRsnbMKcibnNZfbY5nfiBg3TwRvWSNUE2DVb",
+    "name": "Platinum",
+    "symbol": "PLAT",
+    "score": 75,
+    "risk": "low",
+    "flags": [
+     "Largest holder owns 23.0% of supply.",
+     "Top 10 holders own 89.0% of supply."
+    ],
+    "program": "spl-token-2022",
+    "supply": "999,996.9013",
+    "mint_authority": false,
+    "freeze_authority": false,
+    "tx": 8
+   },
+   {
+    "mint": "fTfXmcxg3p5qYU3jp5kiaMAca9sVkwcHyY7YBS5Qp5K",
+    "name": "VITALGALIA certifié",
+    "symbol": "VITALG",
+    "score": 75,
+    "risk": "low",
+    "flags": [
+     "Largest holder owns 30.0% of supply.",
+     "Top 10 holders own 100.0% of supply."
+    ],
+    "program": "spl-token-2022",
+    "supply": "10,000,000,000",
+    "mint_authority": false,
+    "freeze_authority": false,
+    "tx": 7
+   },
+   {
+    "mint": "7jP6rm8zEd2kLgt1vRTzmA11MmbhypHRdU1VyZPripp",
+    "name": "Ripper staked XNT",
+    "symbol": "rXNT",
+    "score": 30,
+    "risk": "high",
+    "flags": [
+     "Mint authority is ACTIVE – the creator can print unlimited new tokens.",
+     "Largest holder owns 99.6% of supply.",
+     "Top 10 holders own 100.0% of supply."
+    ],
+    "program": "spl-token-2022",
+    "supply": "10,009,965.1630",
+    "mint_authority": true,
+    "freeze_authority": false,
+    "tx": 6
+   }
+  ],
+  "new": [
+   {
+    "mint": "DfasTL9mSEX5iiFFT3mYe8hJUNMrMQBYMLRwKLHSf1sW",
+    "name": null,
+    "symbol": null,
+    "score": 5,
+    "risk": "high",
+    "flags": [
+     "Mint authority is ACTIVE – the creator can print unlimited new tokens.",
+     "Freeze authority is ACTIVE – the creator can freeze your tokens.",
+     "Largest holder owns 100.0% of supply."
+    ],
+    "program": "spl-token",
+    "supply": "1",
+    "mint_authority": true,
+    "freeze_authority": true,
+    "first_seen": 1797028832,
+    "tx": 1
+   },
+   {
+    "mint": "CvnYevcTjvYcesZKFxPC7DZRRfwLA57Q3fazJt31gA7R",
+    "name": null,
+    "symbol": null,
+    "score": 5,
+    "risk": "high",
+    "flags": [
+     "Mint authority is ACTIVE – the creator can print unlimited new tokens.",
+     "Freeze authority is ACTIVE – the creator can freeze your tokens.",
+     "Largest holder owns 100.0% of supply."
+    ],
+    "program": "spl-token",
+    "supply": "1",
+    "mint_authority": true,
+    "freeze_authority": true,
+    "first_seen": 1797018781,
+    "tx": 1
+   },
+   {
+    "mint": "3gtEJx6tx6SVjHdshtxxu3KB39Bp2JbbNAedSw7e1VUN",
+    "name": null,
+    "symbol": null,
+    "score": 5,
+    "risk": "high",
+    "flags": [
+     "Mint authority is ACTIVE – the creator can print unlimited new tokens.",
+     "Freeze authority is ACTIVE – the creator can freeze your tokens.",
+     "Largest holder owns 100.0% of supply."
+    ],
+    "program": "spl-token",
+    "supply": "1",
+    "mint_authority": true,
+    "freeze_authority": true,
+    "first_seen": 1797016950,
+    "tx": 1
+   }
+  ]
+ },
+ "links": {
+  "bot": "https://t.me/X1RugCheckerBot",
+  "explorer": "https://explorer.mainnet.x1.xyz/address/"
+ }
+}
